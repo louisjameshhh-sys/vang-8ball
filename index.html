@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VANG · 8 Ball Pool Mod Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a10;--panel:#15131d;--border:#2b2740;--ff:#ff9a1f;--ff2:#ffd23f;--ok:#3ddc84;--danger:#ff5050;--text:#e8e6f2;--muted:#8b87a3;--radius:14px;--mono:'JetBrains Mono',ui-monospace,monospace;--disp:'Rajdhani',system-ui,sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:radial-gradient(1200px 800px at 70% -10%,#241a3a 0%,var(--bg) 55%);color:var(--text);font:15px var(--disp)}
+
+#gate{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px}
+#menu{display:none}
+body[data-unlocked="1"] #gate{display:none}
+body[data-unlocked="1"] #menu{display:block}
+
+.card{width:100%;max-width:420px;background:var(--panel);border:1px solid rgba(255,154,31,.45);border-radius:var(--radius);padding:30px 24px;text-align:center;box-shadow:0 0 50px rgba(255,154,31,.12)}
+.logo{font-family:var(--mono);font-size:2rem;letter-spacing:6px;color:var(--ff);text-shadow:0 0 20px rgba(255,154,31,.45);margin-bottom:4px}
+.logo span{color:var(--ff2)}
+.sub{color:var(--muted);font-size:.95rem;margin-bottom:22px;letter-spacing:.5px}
+.label{display:block;text-align:left;font-size:.75rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--ff2);font-family:var(--mono);margin-bottom:8px}
+input{width:100%;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:14px;font-family:var(--mono);font-size:.95rem;text-align:center;letter-spacing:1px}
+input:focus{outline:none;border-color:var(--ff);box-shadow:0 0 0 3px rgba(255,154,31,.2)}
+.btn{margin-top:14px;width:100%;background:linear-gradient(135deg,#ff9a1f,#ff6a00);color:#1a1206;border:0;border-radius:10px;padding:13px 18px;font-family:var(--mono);font-weight:700;font-size:.95rem;cursor:pointer;letter-spacing:2px}
+.btn:hover{filter:brightness(1.1)}
+.hint{margin-top:14px;font-size:.8rem;min-height:1.2em;color:var(--muted)}
+.hint.ok{color:var(--ok)} .hint.err{color:var(--danger)}
+.small{margin-top:18px;font-size:.72rem;color:#6b6782;line-height:1.5}
+.badge{display:inline-block;margin-bottom:16px;padding:5px 12px;border-radius:20px;font-size:.68rem;font-family:var(--mono);border:1px solid var(--muted);color:var(--muted);letter-spacing:1px}
+</style>
+<body>
+  <div id="gate">
+    <div class="card">
+      <div class="logo">VANG</div>
+      <p class="sub">8 Ball Pool Mod Menu</p>
+      <div class="badge">VANG · ACCESS</div>
+      <form id="form">
+        <label class="label" for="key">KEY</label>
+        <input id="key" type="text" autocomplete="off" spellcheck="false" placeholder="VANG-XXXX-XXXX" value="VANG-8BALL-2026" aria-label="VANG key">
+        <button class="btn" type="submit">ENTRAR</button>
+        <p class="hint" id="hint"></p>
+      </form>
+      <p class="small">Las llaves empiezan con <b>VANG-</b>.<br>Ejemplo: <b>VANG-8BALL-2026</b></p>
+    </div>
+  </div>
+  <div id="menu">
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VANG · 8 Ball Pool Mod Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0a10;--panel:#15131d;--border:#2b2740;--ff:#ff9a1f;--ff2:#ffd23f;
+  --ok:#3ddc84;--danger:#ff5050;--text:#e8e6f2;--muted:#8b87a3;
+  --radius:14px;--mono:'JetBrains Mono',ui-monospace,monospace;--disp:'Rajdhani',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:radial-gradient(1200px 800px at 70% -10%,#241a3a 0%,var(--bg) 55%);color:var(--text);font:15px var(--disp)}
+.wrap{max-width:520px;margin:0 auto;padding:20px 16px 60px}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.logo{font-family:var(--mono);font-size:1.5rem;letter-spacing:4px;color:var(--ff);text-shadow:0 0 18px rgba(255,154,31,.4)}
+.logo span{color:var(--ff2)}
+.pill{font-family:var(--mono);font-size:.68rem;padding:4px 10px;border-radius:20px;border:1px solid var(--ok);color:var(--ok);letter-spacing:1px}
+.section{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin-bottom:16px}
+.section h2{font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--ff2);font-family:var(--mono);margin-bottom:14px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.row:last-child{border-bottom:0}
+.row .name{flex:1}
+.row .name b{display:block;font-size:.95rem}
+.row .name small{color:var(--muted);font-size:.78rem}
+.switch{position:relative;width:48px;height:26px;flex:0 0 auto}
+.switch input{opacity:0;width:0;height:0}
+.slider{position:absolute;inset:0;background:#3a3550;border-radius:26px;cursor:pointer;transition:.2s}
+.slider::before{content:"";position:absolute;height:20px;width:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.switch input:checked + .slider{background:linear-gradient(135deg,#ff9a1f,#ff6a00)}
+.switch input:checked + .slider::before{transform:translateX(22px)}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:32px;height:32px;background:#241f38;border:1px solid var(--border);border-radius:8px;color:var(--ff2);font-size:1.1rem;cursor:pointer;font-family:var(--mono)}
+.qty output{min-width:56px;text-align:center;font-family:var(--mono);font-size:1.05rem;color:var(--text)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.chip{background:#241f38;border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center;cursor:pointer;font-family:var(--mono);font-size:.82rem}
+.chip.on{border-color:var(--ff);color:var(--ff);background:#2a1f10}
+.apply{margin-top:6px;width:100%;background:linear-gradient(135deg,#ff9a1f,#ff6a00);color:#1a1206;border:0;border-radius:10px;padding:14px;font-family:var(--mono);font-weight:700;font-size:.95rem;cursor:pointer;letter-spacing:2px}
+.apply:hover{filter:brightness(1.1)}
+.status{margin-top:12px;text-align:center;font-family:var(--mono);font-size:.8rem;color:var(--muted);min-height:1.2em}
+.status.ok{color:var(--ok)}
+.footer{text-align:center;color:#6b6782;font-size:.72rem;font-family:var(--mono);letter-spacing:1px;margin-top:8px}
+</style>
+
+  <div class="wrap">
+    <div class="header">
+      <div class="logo">VANG <span>· 8B</span></div>
+      <div class="pill">MOD ACTIVO</div>
+    </div>
+
+    <div class="section">
+      <h2>Monedas</h2>
+      <div class="row">
+        <div class="name"><b>Cash ilimitado</b><small>Monedas normales sin límite</small></div>
+        <label class="switch"><input type="checkbox" data-mod="cash" checked><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="name"><b>Coins ilimitadas</b><small>Monedas premium sin límite</small></div>
+        <label class="switch"><input type="checkbox" data-mod="coins" checked><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="name"><b>Cantidad por partida</b><small>Boost por victoria</small></div>
+        <div class="qty">
+          <button data-dec>−</button>
+          <output data-out>1000</output>
+          <button data-inc>+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Taco y bolas</h2>
+      <div class="row">
+        <div class="name"><b>Taco legendario</b><small>Potencia y precisión máximas</small></div>
+        <label class="switch"><input type="checkbox" data-mod="cue" checked><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="name"><b>Puntería asistida</b><small>Línea de tiro automática</small></div>
+        <label class="switch"><input type="checkbox" data-mod="aim" checked><span class="slider"></span></label>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Vestuario</h2>
+      <div class="grid2" data-multi>
+        <div class="chip on" data-item="Cue Pro">Cue Pro</div>
+        <div class="chip on" data-item="Mesa VIP">Mesa VIP</div>
+        <div class="chip" data-item="Personaje Rare">Personaje Rare</div>
+        <div class="chip" data-item="Efectos Épicos">Efectos Épicos</div>
+      </div>
+    </div>
+
+    <button class="apply" id="apply">APLICAR MOD</button>
+    <div class="status" id="status">Ajusta y pulsa APLICAR MOD</div>
+    <div class="footer">VANG · 8 BALL POOL · MOD MENU</div>
+  </div>
+<script>
+(function(){
+  var amount=1000,out=document.querySelector('[data-out]');
+  document.querySelector('[data-inc]').onclick=function(){amount+=500;out.textContent=amount;};
+  document.querySelector('[data-dec]').onclick=function(){amount=Math.max(500,amount-500);out.textContent=amount;};
+  document.querySelectorAll('[data-multi] .chip').forEach(function(c){
+    c.onclick=function(){c.classList.toggle('on');};
+  });
+  var status=document.getElementById('status');
+  document.getElementById('apply').onclick=function(){
+    var mods=[];
+    document.querySelectorAll('[data-mod]').forEach(function(i){if(i.checked)mods.push(i.getAttribute('data-mod'));});
+    var items=[];document.querySelectorAll('[data-multi] .chip.on').forEach(function(c){items.push(c.getAttribute('data-item'));});
+    status.className='status ok';
+    status.textContent='Mod aplicado · '+mods.length+' funciones + '+items.length+' items · boost '+amount;
+    try{localStorage.setItem('vang_8ball_mod',JSON.stringify({mods:mods,items:items,boost:amount}));}catch(_){}
+  };
+})();
+</script>
+
+
+  </div>
+<script>
+(function(){
+  var form=document.getElementById('form'),input=document.getElementById('key'),hint=document.getElementById('hint');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var k=(input.value||'').trim();
+    if(!/^VANG-/i.test(k)){hint.className='hint err';hint.textContent='Llave inválida: debe empezar con VANG-';return;}
+    try{localStorage.setItem('vang_key',k);localStorage.setItem('ff-api-key',k);}catch(_){}
+    hint.className='hint ok';hint.textContent='Acceso concedido · abriendo mod menu…';
+    setTimeout(function(){document.body.setAttribute('data-unlocked','1');},300);
+  });
+})();
+</script>
+</body>
+</html>
